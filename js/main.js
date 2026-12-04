@@ -3,7 +3,7 @@
 ─────────────────────────────────────────── */
 
 // Fecha destino (año, mes-1, día, hora, minuto, segundo)
-const TARGET = new Date(2026, 11, 4, 0, 0, 0);
+const TARGET = new Date(2026, 11, 4, 22, 0, 0);
 
 // Carpeta donde están las imágenes
 const IMG_FOLDER = 'img/';
