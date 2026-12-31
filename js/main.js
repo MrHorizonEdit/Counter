@@ -10,9 +10,9 @@ const IMG_FOLDER = 'img/';
 
 // Lista de imágenes de esa carpeta (agrega o quita los que tengas)
 const IMAGES = [
-  '001.webp',
   '002.webp',
   '003.webp',
+  '001.webp',
   '004.webp',
   '005.webp',
   '006.webp',
